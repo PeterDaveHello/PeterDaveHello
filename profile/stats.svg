@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Peter Dave Hello&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 2332, Total Commits  (last year) : 1382, Total PRs: 4964, Total Issues: 1616, Contributed to (last year): 128</desc>
+        <desc id="descId">Total Stars Earned: 2332, Total Commits  (last year) : 1402, Total PRs: 4974, Total Issues: 1616, Contributed to (last year): 128</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 2.775981978314784;
+        stroke-dashoffset: 2.726897888620894;
       }
     }
   
